@@ -2,14 +2,14 @@
 
 Este repositório contém o código-fonte do **LACA (LLM-based Agent for Credit Analysis)**, um agente inteligente baseado em Modelos de Linguagem de Grande Escala (LLMs) desenvolvido como Trabalho de Conclusão de Curso (TCC) para o curso de Ciências Econômicas da Universidade Regional de Blumenau (FURB).
 
-[cite_start]Diferente dos modelos preditivos tradicionais focados em *credit scoring* probabilístico, o LACA propõe uma abordagem analítica estruturada. Ele atua na esteira de análise de crédito corporativo gerando pareceres fundamentados e estruturados em linguagem natural, ponderando indicadores fundamentalistas e o contexto econômico-setorial de empresas.
+Diferente dos modelos preditivos tradicionais focados em *credit scoring* probabilístico, o LACA propõe uma abordagem analítica estruturada. Ele atua na esteira de análise de crédito corporativo gerando pareceres fundamentados e estruturados em linguagem natural, ponderando indicadores fundamentalistas e o contexto econômico-setorial de empresas.
 
 ---
 
 ## 📌 Funcionalidades e Abordagem Analítica
 
 - **Raciocínio via Chain-of-Thought (CoT):** O agente utiliza a técnica de cadeia de raciocínio para decompor a complexidade da análise financeira em etapas intermediárias de pensamento antes de emitir um parecer final.
-- **Lógica Decisória Estruturada ($D(e)$):** O agente avalia as empresas mapeando seu conjunto de indicadores financeiros sob duas grandes restrições:
+- **Lógica Decisória Estruturada (D(e)):** O agente avalia as empresas mapeando seu conjunto de indicadores financeiros sob duas grandes restrições:
   - **Critérios de Reprovação Automática ($C_{auto}$):** Filtros heurísticos determinísticos baseados na política de crédito.
   - **Fatores de Atenção ($F_{at}$):** Sinais de alerta financeiros ou operacionais ponderados de forma holística pelo modelo.
   - **XAI (Inteligência Artificial Explicável):** Mitiga o efeito de "caixa preta" ao emitir uma estrutura obrigatória de parecer contendo: Resumo Executivo, Contexto Setorial Aplicado, *Highlights* Positivos, Pontos de Atenção e Parecer Final de Crédito (Aprovado, Aprovado com Ressalvas ou Reprovado) acompanhado de justificativas explícitas.
@@ -35,7 +35,7 @@ A arquitetura de software implementada é dividida em um pipeline de dados compo
 
 O LACA foi instruído a processar informações multidimensionais para cada empresa, divididas entre aspectos quantitativos e qualitativos:
 
-| Categoria | Variável | [cite_start]Função Analítica  |
+| Categoria | Variável | Função Analítica  |
 | :--- | :--- | :--- |
 | **Rentabilidade & Desempenho** | Margem Bruta, Margem EBITDA e Margem Líquida | Eficiência operacional, geração de caixa e lucratividade final após tributos. |
 | **Tendências** | Variação da Receita e Variação da Margem EBITDA | Trajetória temporal de crescimento e evolução da performance do negócio. |
